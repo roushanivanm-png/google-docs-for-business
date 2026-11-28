@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Document icon">
+  <path d="M12 4h17l9 9v29a2 2 0 0 1-2 2H12a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="#1f5fbf"/>
+  <path d="M29 4v7a2 2 0 0 0 2 2h7z" fill="#9dbbea"/>
+  <rect x="16" y="20" width="16" height="2.6" rx="1.3" fill="#fff"/>
+  <rect x="16" y="26" width="16" height="2.6" rx="1.3" fill="#fff"/>
+  <rect x="16" y="32" width="10" height="2.6" rx="1.3" fill="#fff"/>
+</svg>

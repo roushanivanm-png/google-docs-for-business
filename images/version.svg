@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="Arial, Helvetica, sans-serif">
+  <rect x="10" y="10" width="620" height="300" rx="14" fill="#ffffff" stroke="#d5dae3" stroke-width="2"/>
+  <rect x="30" y="36" width="330" height="250" rx="8" fill="#f7f8fb"/>
+  <rect x="54" y="64" width="200" height="14" rx="4" fill="#1d2433"/>
+  <rect x="54" y="98" width="270" height="9" rx="4.5" fill="#c9d0dc"/>
+  <rect x="54" y="118" width="250" height="9" rx="4.5" fill="#c9d0dc"/>
+  <rect x="54" y="138" width="110" height="9" rx="4.5" fill="#c9d0dc"/><rect x="168" y="136" width="90" height="13" fill="#d8efe0"/>
+  <rect x="54" y="168" width="260" height="9" rx="4.5" fill="#c9d0dc"/>
+  <rect x="54" y="188" width="230" height="9" rx="4.5" fill="#c9d0dc"/>
+  <rect x="54" y="218" width="200" height="9" rx="4.5" fill="#c9d0dc"/>
+  <rect x="380" y="36" width="230" height="250" rx="8" fill="#ffffff" stroke="#d5dae3"/>
+  <text x="396" y="64" font-size="15" font-weight="bold" fill="#1d2433">Version history</text>
+  <rect x="380" y="78" width="230" height="58" fill="#e6eefb"/>
+  <text x="396" y="100" font-size="13" font-weight="bold" fill="#1d2433">Final – approved</text>
+  <text x="396" y="120" font-size="12" fill="#5a6475">Nov 20, 4:15 PM · HR Manager</text>
+  <text x="396" y="160" font-size="13" font-weight="bold" fill="#1d2433">Draft 2 – after review</text>
+  <text x="396" y="180" font-size="12" fill="#5a6475">Nov 18, 9:02 AM · Team Leader</text>
+  <text x="396" y="216" font-size="13" fill="#1d2433">Nov 15, 2:40 PM</text>
+  <text x="396" y="236" font-size="12" fill="#5a6475">HR Manager</text>
+  <rect x="396" y="252" width="150" height="26" rx="13" fill="#1f5fbf"/><text x="471" y="270" font-size="12" fill="#fff" text-anchor="middle">Restore this version</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Arial, Helvetica, sans-serif">
+  <rect x="10" y="10" width="620" height="280" rx="14" fill="#ffffff" stroke="#d5dae3" stroke-width="2"/>
+  <text x="36" y="56" font-size="17" font-weight="bold" fill="#1d2433">4. Leave Requests</text>
+  <text x="36" y="96" font-size="16" fill="#1d2433">Employees must file leave requests at least</text>
+  <text x="36" y="124" font-size="16" fill="#1d2433"><tspan fill="#b3261e" text-decoration="line-through">three</tspan> <tspan fill="#1e7a45" font-weight="bold" text-decoration="underline">five</tspan> working days before the</text>
+  <text x="36" y="152" font-size="16" fill="#1d2433">intended date, using the online form.</text>
+  <rect x="36" y="186" width="350" height="76" rx="10" fill="#f3f5f9"/>
+  <text x="52" y="214" font-size="13" fill="#5a6475">Mode:</text>
+  <rect x="98" y="200" width="112" height="22" rx="11" fill="#1e7a45"/><text x="154" y="215" font-size="12" fill="#fff" text-anchor="middle">✎ Suggesting</text>
+  <text x="52" y="246" font-size="13" fill="#5a6475">Edits appear as suggestions, not changes.</text>
+  <rect x="412" y="60" width="200" height="140" rx="10" fill="#ffffff" stroke="#1e7a45" stroke-width="2"/>
+  <circle cx="434" cy="86" r="11" fill="#1e7a45"/><text x="434" y="90" font-size="10" fill="#fff" text-anchor="middle">TL</text>
+  <text x="452" y="90" font-size="13" font-weight="bold" fill="#1d2433">Team Leader</text>
+  <text x="426" y="116" font-size="12" fill="#3b4658">Replace: “three”</text>
+  <text x="426" y="134" font-size="12" fill="#3b4658">with “five”</text>
+  <rect x="426" y="156" width="80" height="28" rx="14" fill="#1e7a45"/><text x="466" y="175" font-size="12" fill="#fff" text-anchor="middle">✓ Accept</text>
+  <rect x="514" y="156" width="80" height="28" rx="14" fill="#fbe9e7"/><text x="554" y="175" font-size="12" fill="#b3261e" text-anchor="middle">✗ Reject</text>
+</svg>
